@@ -10,7 +10,7 @@ I design fast developer tools, accessible design systems, and low-latency web ru
 **Current focus:** Building real-time SVG rendering pipelines and incremental TypeScript compilers.
 
 <p align="center">
-  <img src="./assets/stats-strip.svg" alt="GitHub statistics summary for sheikhsohan" width="100%" />
+  <img src="./Personal/assets/stats-strip.svg" alt="GitHub statistics summary for sheikhsohan" width="100%" />
 </p>
 
 <p align="center">
