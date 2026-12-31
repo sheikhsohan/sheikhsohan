@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./Public/assets/hero-banner.svg" alt="Md. Hadiuzzaman (Sohan) — Student & Web App Developer" width="100%" />
+  <img src="./Personal/assets/hero-banner.svg" alt="Md. Hadiuzzaman (Sohan) — Student & Web App Developer" width="100%" />
 </p>
 
 ### About
@@ -9,19 +9,19 @@ I'm a Web Designer based in Bangladesh on GitHub since 2022. Maintaining 61 publ
 **Current focus:** Working on PyForge-Studio — Web based python editor
 
 <p align="center">
-  <img src="./Public/assets/stats-strip.svg" alt="GitHub statistics summary for sheikhsohan" width="100%" />
+  <img src="./Personal/assets/stats-strip.svg" alt="GitHub statistics summary for sheikhsohan" width="100%" />
 </p>
 
 <p align="center">
-  <img src="./Public/assets/commit-pulse.svg" alt="Yearly commit rhythm chart" width="100%" />
+  <img src="./Personal/assets/commit-pulse.svg" alt="Yearly commit rhythm chart" width="100%" />
 </p>
 
 <p align="center">
-  <img src="./Public/assets/language-breakdown.svg" alt="Language distribution chart" width="100%" />
+  <img src="./Personal/assets/language-breakdown.svg" alt="Language distribution chart" width="100%" />
 </p>
 
 <p align="center">
-  <img src="./Public/assets/activity-heatmap.svg" alt="52-week contribution activity heatmap" width="100%" />
+  <img src="./Personal/assets/activity-heatmap.svg" alt="52-week contribution activity heatmap" width="100%" />
 </p>
 
 ### Featured Projects
