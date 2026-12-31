@@ -1,6 +1,6 @@
 
 <p align="center">
-  <img src=".Personal/assets/hero-banner.svg" alt="Md. Hadiuzzaman (Sohan) — Web Designer & Developer" width="100%" />
+  <img src="./Personal/assets/hero-banner.svg" alt="Md. Hadiuzzaman (Sohan) — Web Designer & Developer" width="100%" />
 </p>
 
 ### About
