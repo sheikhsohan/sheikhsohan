@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="216" viewBox="0 0 840 216" role="img" aria-label="Yearly commit rhythm bar chart">
+  <defs>
+    <linearGradient id="bar-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#fb7185"/>
+      <stop offset="100%" stop-color="#a78bfa" stop-opacity="0.65"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.5" y="0.5" width="839" height="215" rx="14" fill="#11101b" stroke="#2e2948"/>
+  <text x="20" y="28" fill="#f5f3ff" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Plus Jakarta Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="600">Yearly Commit Rhythm</text>
+  <text x="820" y="28" text-anchor="end" fill="#a19bb8" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">Peak: Dec (29 commits)</text>
+  <line x1="48" y1="178.0" x2="812" y2="178.0" stroke="#2e2948" stroke-opacity="0.9" stroke-dasharray="none"/>
+  <text x="38" y="182.0" text-anchor="end" fill="#a19bb8" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10">0</text>
+  <line x1="48" y1="124.0" x2="812" y2="124.0" stroke="#2e2948" stroke-opacity="0.45" stroke-dasharray="3 4"/>
+  <text x="38" y="128.0" text-anchor="end" fill="#a19bb8" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10">15</text>
+  <line x1="48" y1="70.0" x2="812" y2="70.0" stroke="#2e2948" stroke-opacity="0.45" stroke-dasharray="3 4"/>
+  <text x="38" y="74.0" text-anchor="end" fill="#a19bb8" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10">29</text>
+  <rect class="cb-bar" style="animation-delay:0.00s" x="62.8" y="174.0" width="34.0" height="4.0" rx="4" fill="url(#bar-grad)"/>
+  <rect class="cb-bar" style="animation-delay:0.08s" x="126.5" y="174.0" width="34.0" height="4.0" rx="4" fill="url(#bar-grad)"/>
+  <rect class="cb-bar" style="animation-delay:0.16s" x="190.2" y="174.0" width="34.0" height="4.0" rx="4" fill="url(#bar-grad)"/>
+  <rect class="cb-bar" style="animation-delay:0.24s" x="253.8" y="174.0" width="34.0" height="4.0" rx="4" fill="url(#bar-grad)"/>
+  <rect class="cb-bar" style="animation-delay:0.32s" x="317.5" y="174.0" width="34.0" height="4.0" rx="4" fill="url(#bar-grad)"/>
+  <rect class="cb-bar" style="animation-delay:0.40s" x="381.2" y="174.0" width="34.0" height="4.0" rx="4" fill="url(#bar-grad)"/>
+  <rect class="cb-bar" style="animation-delay:0.48s" x="444.8" y="174.0" width="34.0" height="4.0" rx="4" fill="url(#bar-grad)"/>
+  <rect class="cb-bar" style="animation-delay:0.56s" x="508.5" y="174.0" width="34.0" height="4.0" rx="4" fill="url(#bar-grad)"/>
+  <rect class="cb-bar" style="animation-delay:0.64s" x="572.2" y="174.0" width="34.0" height="4.0" rx="4" fill="url(#bar-grad)"/>
+  <rect class="cb-bar" style="animation-delay:0.72s" x="635.8" y="174.0" width="34.0" height="4.0" rx="4" fill="url(#bar-grad)"/>
+  <rect class="cb-bar" style="animation-delay:0.80s" x="699.5" y="174.0" width="34.0" height="4.0" rx="4" fill="url(#bar-grad)"/>
+  <rect class="cb-bar" style="animation-delay:0.88s" x="763.2" y="70.0" width="34.0" height="108.0" rx="4" fill="#f59e0b"/><text x="780.2" y="62.0" text-anchor="middle" fill="#f59e0b" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="600">29</text>
+  <text x="79.8" y="200" text-anchor="middle" fill="#a19bb8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Plus Jakarta Sans', Helvetica, Arial, sans-serif" font-size="10.5">Jan</text>
+  <text x="143.5" y="200" text-anchor="middle" fill="#a19bb8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Plus Jakarta Sans', Helvetica, Arial, sans-serif" font-size="10.5">Feb</text>
+  <text x="207.2" y="200" text-anchor="middle" fill="#a19bb8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Plus Jakarta Sans', Helvetica, Arial, sans-serif" font-size="10.5">Mar</text>
+  <text x="270.8" y="200" text-anchor="middle" fill="#a19bb8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Plus Jakarta Sans', Helvetica, Arial, sans-serif" font-size="10.5">Apr</text>
+  <text x="334.5" y="200" text-anchor="middle" fill="#a19bb8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Plus Jakarta Sans', Helvetica, Arial, sans-serif" font-size="10.5">May</text>
+  <text x="398.2" y="200" text-anchor="middle" fill="#a19bb8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Plus Jakarta Sans', Helvetica, Arial, sans-serif" font-size="10.5">Jun</text>
+  <text x="461.8" y="200" text-anchor="middle" fill="#a19bb8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Plus Jakarta Sans', Helvetica, Arial, sans-serif" font-size="10.5">Jul</text>
+  <text x="525.5" y="200" text-anchor="middle" fill="#a19bb8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Plus Jakarta Sans', Helvetica, Arial, sans-serif" font-size="10.5">Aug</text>
+  <text x="589.2" y="200" text-anchor="middle" fill="#a19bb8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Plus Jakarta Sans', Helvetica, Arial, sans-serif" font-size="10.5">Sep</text>
+  <text x="652.8" y="200" text-anchor="middle" fill="#a19bb8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Plus Jakarta Sans', Helvetica, Arial, sans-serif" font-size="10.5">Oct</text>
+  <text x="716.5" y="200" text-anchor="middle" fill="#a19bb8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Plus Jakarta Sans', Helvetica, Arial, sans-serif" font-size="10.5">Nov</text>
+  <text x="780.2" y="200" text-anchor="middle" fill="#a19bb8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Plus Jakarta Sans', Helvetica, Arial, sans-serif" font-size="10.5">Dec</text>
+  <style>
+    .cb-bar { transform-box: fill-box; transform-origin: bottom center; animation: cbPulse 3.80s ease-in-out infinite alternate; }
+    @keyframes cbPulse {
+      0% { transform: scaleY(0.84); opacity: 0.85; }
+      100% { transform: scaleY(1); opacity: 1; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .cb-bar { animation: none !important; }
+    }
+  </style>
+</svg>
