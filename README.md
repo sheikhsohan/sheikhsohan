@@ -1,13 +1,12 @@
-
 <p align="center">
-  <img src="./Personal/assets/hero-banner.svg" alt="Md. Hadiuzzaman (Sohan) — Web Designer & Developer" width="100%" />
+  <img src="./Personal/assets/hero-banner.svg" alt="Md. Hadiuzzaman (Sohan) — Student & Web App Developer" width="100%" />
 </p>
 
 ### About
 
-I design fast developer tools, accessible design systems, and low-latency web runtimes. Focused on turning complex distributed data into calm, tactile interfaces.
+I'm a student from Bangladesh building practical browser-based tools and responsive web apps. Recently focused on TypeScript utilities, interactive editors, and clean frontend interfaces deployed on Vercel.
 
-**Current focus:** Building real-time SVG rendering pipelines and incremental TypeScript compilers.
+**Current focus:** Developing PyForge Studio (a web-based Python editor) and bilingual web utilities.
 
 <p align="center">
   <img src="./Personal/assets/stats-strip.svg" alt="GitHub statistics summary for sheikhsohan" width="100%" />
@@ -29,20 +28,22 @@ I design fast developer tools, accessible design systems, and low-latency web ru
 
 | Project | Description | Language | Stars |
 | :--- | :--- | :--- | ---: |
-| [**gridline**](https://github.com/mayalin-dev/gridline) | Zero-dependency SVG sparkline and heatmap generator built for docs and READMEs. | TypeScript | 1.5k |
-| [**kestrel-cache**](https://github.com/mayalin-dev/kestrel-cache) | Lock-free LRU edge cache written in Rust with deterministic memory budgets. | Rust | 1.1k |
-| [**difftrace**](https://github.com/mayalin-dev/difftrace) | Terminal visual profiler that tracks bundle regressions across pull requests. | Go | 640 |
-| [**palette-notes**](https://github.com/mayalin-dev/palette-notes) | Accessible APCA contrast calculator and Tailwind token exporter. | TypeScript | 180 |
+| [**PyForge-Studio**](https://github.com/sheikhsohan/PyForge-Studio) | Web-based Python editor deployed on Vercel. | TypeScript | 0 |
+| [**The-Daily-Bangla-Newspaper-App**](https://github.com/sheikhsohan/The-Daily-Bangla-Newspaper-App) | Bangla digital newspaper web application. | TypeScript | 0 |
+| [**Bilingual-vCard-QR-Generator**](https://github.com/sheikhsohan/Bilingual-vCard-QR-Generator) | Bilingual digital vCard and QR code generator. | JavaScript | 0 |
+| [**Responsive-Viewport-Contrast-Checker**](https://github.com/sheikhsohan/Responsive-Viewport-Contrast-Checker) | Viewport responsiveness and color contrast checker utility. | TypeScript | 0 |
+| [**Invoice-Quotation-Generator**](https://github.com/sheikhsohan/Invoice-Quotation-Generator) | Browser-based invoice and quotation generator. | TypeScript | 0 |
+| [**aura-sound-3d**](https://github.com/sheikhsohan/aura-sound-3d) | Interactive 3D sound experience built with TypeScript. | TypeScript | 0 |
 
 ### Tech Stack
 
-- **Interface:** TypeScript · React 19 · Tailwind CSS · WebGL · SVG
-- **Systems:** Node.js · Rust · Go · PostgreSQL · GraphQL
-- **Infrastructure:** Docker · GitHub Actions · Cloudflare Workers · Redis
-- **Workflow:** Vite · Playwright · Figma · Storybook
+- **Frontend:** HTML · CSS · JavaScript · TypeScript · Responsive UI
+- **Languages:** Python · PHP · TypeScript · JavaScript
+- **Hosting:** Vercel · Cloudflare Pages · GitHub
+- **Focus Areas:** Web Editors · QR & vCard Tools · Contrast Utilities · 3D Audio
 
 ---
 
 <p align="center">
-  [GitHub](https://github.com/mayalin-dev) &nbsp;·&nbsp; [Website](https://hadiuzzamansohan.pages.dev) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/md-hadiuzzaman-3bb50a263) &nbsp;·&nbsp; [Email](mailto:princesohan751@gmail.com)
+  [GitHub](https://github.com/sheikhsohan) &nbsp;·&nbsp; [Website](https://hadiuzzamansohan.pages.dev/)
 </p>
