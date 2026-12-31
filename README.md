@@ -45,5 +45,5 @@ I'm a Web Designer based in Bangladesh on GitHub since 2022. Maintaining 61 publ
 ---
 
 <p align="center">
-  [GitHub](https://github.com/sheikhsohan) &nbsp;·&nbsp; [Website](https://hadiuzzamansohan.pages.dev/) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/md-hadiuzzaman-3bb50a263)
+  <a href="https://github.com/sheikhsohan">GitHub</a> &nbsp;·&nbsp; <a href="https://hadiuzzamansohan.pages.dev/">Website</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/md-hadiuzzaman-3bb50a263">LinkedIn</a>
 </p>
