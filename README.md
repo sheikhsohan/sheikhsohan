@@ -1,19 +1,15 @@
 <p align="center">
-  <img src="./Personal/assets/hero-banner.svg" alt="Md. Hadiuzzaman (Sohan) — Student & Web App Developer" width="100%" />
+  <img src="./assets/hero-banner.svg" alt="Md. Hadiuzzaman (Sohan) — Student & Web App Developer" width="100%" />
 </p>
 
 ### About
 
-I'm a student from Bangladesh building practical browser-based tools and responsive web apps. Recently focused on TypeScript utilities, interactive editors, and clean frontend interfaces deployed on Vercel.
+I'm a Web Designer based in Bangladesh on GitHub since 2022. Maintaining 61 public original repositories across HTML, JavaScript, CSS and TypeScript. 24 projects include live deployments.
 
-**Current focus:** Developing PyForge Studio (a web-based Python editor) and bilingual web utilities.
-
-<p align="center">
-  <img src="./Personal/assets/stats-strip.svg" alt="GitHub statistics summary for sheikhsohan" width="100%" />
-</p>
+**Current focus:** Working on PyForge-Studio — Web based python editor
 
 <p align="center">
-  <img src="./assets/activity-heatmap.svg" alt="52-week contribution activity heatmap" width="100%" />
+  <img src="./assets/stats-strip.svg" alt="GitHub statistics summary for sheikhsohan" width="100%" />
 </p>
 
 <p align="center">
@@ -24,26 +20,30 @@ I'm a student from Bangladesh building practical browser-based tools and respons
   <img src="./assets/language-breakdown.svg" alt="Language distribution chart" width="100%" />
 </p>
 
+<p align="center">
+  <img src="./assets/activity-heatmap.svg" alt="52-week contribution activity heatmap" width="100%" />
+</p>
+
 ### Featured Projects
 
 | Project | Description | Language | Stars |
 | :--- | :--- | :--- | ---: |
-| [**PyForge-Studio**](https://github.com/sheikhsohan/PyForge-Studio) | Web-based Python editor deployed on Vercel. | TypeScript | 0 |
-| [**The-Daily-Bangla-Newspaper-App**](https://github.com/sheikhsohan/The-Daily-Bangla-Newspaper-App) | Bangla digital newspaper web application. | TypeScript | 0 |
-| [**Bilingual-vCard-QR-Generator**](https://github.com/sheikhsohan/Bilingual-vCard-QR-Generator) | Bilingual digital vCard and QR code generator. | JavaScript | 0 |
-| [**Responsive-Viewport-Contrast-Checker**](https://github.com/sheikhsohan/Responsive-Viewport-Contrast-Checker) | Viewport responsiveness and color contrast checker utility. | TypeScript | 0 |
-| [**Invoice-Quotation-Generator**](https://github.com/sheikhsohan/Invoice-Quotation-Generator) | Browser-based invoice and quotation generator. | TypeScript | 0 |
-| [**aura-sound-3d**](https://github.com/sheikhsohan/aura-sound-3d) | Interactive 3D sound experience built with TypeScript. | TypeScript | 0 |
+| [**Bilingual-vCard-QR-Generator**](https://github.com/sheikhsohan/Bilingual-vCard-QR-Generator) | Bilingual vCard QR Generator · Live web app | JavaScript | 0 |
+| [**Responsive-Viewport-Contrast-Checker**](https://github.com/sheikhsohan/Responsive-Viewport-Contrast-Checker) | Responsive Viewport Contrast Checker · Live web app | TypeScript | 0 |
+| [**The-Daily-Bangla-Newspaper-App**](https://github.com/sheikhsohan/The-Daily-Bangla-Newspaper-App) | The Daily Bangla Newspaper App · Live web app | TypeScript | 0 |
+| [**PyForge-Studio**](https://github.com/sheikhsohan/PyForge-Studio) | Web based python editor | TypeScript | 0 |
+| [**PHP---Project-1**](https://github.com/sheikhsohan/PHP---Project-1) | Public repository on GitHub. | PHP | 1 |
+| [**Invoice-Quotation-Generator**](https://github.com/sheikhsohan/Invoice-Quotation-Generator) | Invoice Quotation Generator · Live web app | TypeScript | 0 |
 
 ### Tech Stack
 
-- **Frontend:** HTML · CSS · JavaScript · TypeScript · Responsive UI
-- **Languages:** Python · PHP · TypeScript · JavaScript
-- **Hosting:** Vercel · Cloudflare Pages · GitHub
-- **Focus Areas:** Web Editors · QR & vCard Tools · Contrast Utilities · 3D Audio
+- **Frontend:** HTML · JavaScript · CSS · TypeScript
+- **Languages & Backend:** Python · PHP
+- **Hosting & Platforms:** GitHub · Cloudflare Pages · Vercel
+- **Topics & Focus:** Responsive UI · Web Utilities · Interactive 3D & Audio
 
 ---
 
 <p align="center">
-  [GitHub](https://github.com/sheikhsohan) &nbsp;·&nbsp; [Website](https://hadiuzzamansohan.pages.dev/)
+  [GitHub](https://github.com/sheikhsohan) &nbsp;·&nbsp; [Website](https://hadiuzzamansohan.pages.dev/) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/md-hadiuzzaman-3bb50a263)
 </p>
